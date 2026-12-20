@@ -1,0 +1,74 @@
+{
+  "appName": {
+    "message": "AI Visualizer for ChatGPT"
+  },
+  "appDescription": {
+    "message": "Visualize ChatGPT's current state with customizable animated indicators."
+  },
+  "visualizerControls": {
+    "message": "Visualizer controls"
+  },
+  "style": {
+    "message": "Style"
+  },
+  "preview": {
+    "message": "Preview"
+  },
+  "previewOnly": {
+    "message": "Preview only — does not change the detected ChatGPT state."
+  },
+  "display": {
+    "message": "Display"
+  },
+  "iconOnly": {
+    "message": "Icon only"
+  },
+  "iconOnlyDescription": {
+    "message": "Show only the state visual"
+  },
+  "size": {
+    "message": "Size"
+  },
+  "position": {
+    "message": "Position"
+  },
+  "top": {
+    "message": "Top"
+  },
+  "middle": {
+    "message": "Middle"
+  },
+  "bottom": {
+    "message": "Bottom"
+  },
+  "changesApplyInstantly": {
+    "message": "Changes apply instantly."
+  },
+  "privacySummary": {
+    "message": "Settings are stored only in your browser. Conversation content is not collected or sent externally."
+  },
+  "stateIdle": {
+    "message": "READY"
+  },
+  "stateThinking": {
+    "message": "THINKING"
+  },
+  "stateAnswering": {
+    "message": "ANSWERING"
+  },
+  "stateComplete": {
+    "message": "COMPLETE"
+  },
+  "previewIdle": {
+    "message": "Idle"
+  },
+  "previewThinking": {
+    "message": "Thinking"
+  },
+  "previewAnswering": {
+    "message": "Answering"
+  },
+  "previewComplete": {
+    "message": "Complete"
+  }
+}

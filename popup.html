@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title data-i18n="appName">AI Visualizer for ChatGPT</title>
+
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+
+  <body>
+    <main class="app">
+      <header class="header">
+        <div>
+          <div class="eyebrow">AI VISUALIZER</div>
+
+          <div class="subtitle" data-i18n="visualizerControls">
+            Visualizer controls
+          </div>
+        </div>
+
+        <label class="switch">
+          <input id="enabled-toggle" type="checkbox" />
+
+          <span class="switch-track">
+            <span class="switch-thumb"></span>
+          </span>
+        </label>
+      </header>
+
+      <section class="section">
+        <div class="section-label" data-i18n="style">Style</div>
+
+        <div class="segmented">
+          <button type="button" data-renderer="orb">Orb</button>
+          <button type="button" data-renderer="minimal">Minimal</button>
+          <button type="button" data-renderer="heartbeat">Heartbeat</button>
+          <button type="button" data-renderer="core">Core</button>
+          <button type="button" data-renderer="reactor">Reactor</button>
+        </div>
+      </section>
+
+      <section class="section preview-section">
+        <div class="section-label preview-heading">
+          <span data-i18n="preview">Preview</span>
+          <span id="preview-state-label">READY</span>
+        </div>
+
+        <div class="preview-stage">
+          <div id="visualizer-preview"></div>
+        </div>
+
+        <div class="preview-state-grid">
+          <button
+            type="button"
+            data-preview-state="IDLE"
+            class="is-active"
+            data-i18n="previewIdle"
+          >
+            Idle
+          </button>
+
+          <button
+            type="button"
+            data-preview-state="THINKING"
+            data-i18n="previewThinking"
+          >
+            Thinking
+          </button>
+
+          <button
+            type="button"
+            data-preview-state="ANSWERING"
+            data-i18n="previewAnswering"
+          >
+            Answering
+          </button>
+
+          <button
+            type="button"
+            data-preview-state="COMPLETE"
+            data-i18n="previewComplete"
+          >
+            Complete
+          </button>
+        </div>
+
+        <div class="preview-note" data-i18n="previewOnly">
+          Preview only — does not change the detected ChatGPT state.
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-label" data-i18n="display">Display</div>
+
+        <div class="option-row">
+          <div class="option-copy">
+            <div class="option-title" data-i18n="iconOnly">Icon only</div>
+
+            <div class="option-description" data-i18n="iconOnlyDescription">
+              Show only the state visual
+            </div>
+          </div>
+
+          <label class="switch">
+            <input id="icon-only-toggle" type="checkbox" />
+
+            <span class="switch-track">
+              <span class="switch-thumb"></span>
+            </span>
+          </label>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-label size-heading">
+          <span data-i18n="size">Size</span>
+          <span id="size-value">3</span>
+        </div>
+
+        <div class="size-control">
+          <span class="size-edge">1</span>
+
+          <input
+            id="size-range"
+            type="range"
+            min="1"
+            max="6"
+            step="1"
+            value="3"
+          />
+
+          <span class="size-edge">6</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-label" data-i18n="position">Position</div>
+
+        <div class="position-grid" id="position-controls">
+          <button type="button" data-position="top-right" data-i18n="top">
+            Top
+          </button>
+
+          <button type="button" data-position="middle-right" data-i18n="middle">
+            Middle
+          </button>
+
+          <button type="button" data-position="bottom-right" data-i18n="bottom">
+            Bottom
+          </button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div data-i18n="changesApplyInstantly">Changes apply instantly.</div>
+        <div class="privacy-summary" data-i18n="privacySummary">
+          Settings are stored only in your browser. Conversation content is not
+          collected or sent externally.
+        </div>
+      </footer>
+    </main>
+
+    <script src="dist/popup.js"></script>
+  </body>
+</html>

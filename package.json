@@ -1,0 +1,22 @@
+{
+  "name": "ai-visualizer",
+  "version": "0.0.22",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && esbuild src/content.ts src/background.ts src/popup.ts --bundle --outdir=dist --format=iife --target=chrome120",
+    "package": "npm run build && node scripts/package.mjs",
+    "watch": "esbuild src/content.ts src/background.ts src/popup.ts --bundle --outdir=dist --format=iife --target=chrome120 --watch",
+    "test": "npm run build && node tests/state-detector.mjs && node tests/security.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.2.9",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.3",
+    "playwright": "^1.56.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "animejs": "^4.5.0"
+  },
+  "license": "MIT"
+}
